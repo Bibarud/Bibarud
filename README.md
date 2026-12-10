@@ -1,0 +1,28 @@
+# Uddipan Barman (UddiCode)
+
+I build production AI agents, Remote MCP clients, and self-hosted PHP, Laravel, and WordPress SaaS products.
+
+Portfolio and live demos: [uddicode-agents.pages.dev](https://uddicode-agents.pages.dev/)
+Direct email: `uddipanbarman242@gmail.com`
+
+## Shipped systems (live sandboxes, no login required)
+
+- **RudderWP** ([Live sandbox](https://rudderwp.com/demo/index.html) | [AppSumo $49 deal](https://appsumo.com/products/rudderwp/) | [SKILL.md playbooks](https://github.com/Bibarud/rudderwp-skills))
+  Self-hosted multi-agent and Remote MCP client running inside `wp-admin`. Read actions run automatically while every database mutation requires an explicit human approval click.
+- **CiteScope** ([Live 18-page demo](https://citescope-demo.pages.dev/) | [Codester source](https://www.codester.com/items/78322/citescope-laravel-ai-visibility-saas-platform))
+  Self-hosted Laravel AI search visibility and GEO platform monitoring brand citations, sentiment, and competitor share of voice across ChatGPT, Perplexity, and Google AI Overviews.
+- **PickShelf** ([Live storefront](https://pickshelf-demo.pages.dev/))
+  Multi-domain affiliate storefront and comparison CMS built with PHP 8 and compiled Tailwind CSS v4 (measured at `0.000` CLS with full Schema.org JSON-LD and outbound click analytics).
+
+## Technical writing
+
+- [Why I built a Remote MCP client inside wp-admin with human write approvals](https://bibarud.medium.com/why-i-built-a-remote-mcp-client-inside-wp-admin-with-human-write-approvals-8a37a15833e4)
+- [Why I built a self-hosted AI search visibility tracker instead of paying per-seat GEO SaaS fees](https://bibarud.medium.com/a5a33ae6eba0)
+
+## Hire me for a focused sprint
+
+- **AI agent trial sprint ($300 fixed, 48 to 72 hours):** One working AI agent or MCP tool vertical slice with strict JSON schemas, human write approvals, unit tests, and full repository handover.
+- **White-label deployment ($179 fixed, 48 hours):** Full server deployment, custom branding, and workflow setup for CiteScope or RudderWP.
+- **Direct engineering ($40/hr):** Python (FastAPI, Pydantic), Node.js/TypeScript, PHP/Laravel, WordPress/WooCommerce, and MCP tool integrations.
+
+Email `uddipanbarman242@gmail.com` with your requirements or configure a brief directly at [uddicode-agents.pages.dev](https://uddicode-agents.pages.dev/#sprint).
