@@ -7,6 +7,8 @@ Direct email: `uddipanbarman242@gmail.com`
 
 ## Shipped systems (live sandboxes, no login required)
 
+- **UddiCode OTT** ([Live showcase & package configurator](https://uddicode-ott.pages.dev/) | [6-platform architecture docs](https://github.com/Bibarud/uddicode-ott-architecture))
+  Empty white-label IPTV/OTT media player software (zero streams or channels included) across Android/Android TV (`.apk`, 400K SQLite catalog on 1 GB RAM TVs), Samsung Tizen 4.0-7.0 (`.wgt`), LG webOS 3.x+ (`.ipk`), native Roku BrightScript (`.zip`), Windows 10/11 Store (`.msix`, LibVLC), and Media Station X, paired with a self-hosted Go + HTMX + PostgreSQL Admin, Reseller, and Device Activation Portal ($3,900 full suite / $1,490 starter / $490 48h kickoff vs $25k-$50k agency builds).
 - **RudderWP** ([Live sandbox](https://rudderwp.com/demo/index.html) | [AppSumo $49 deal](https://appsumo.com/products/rudderwp/) | [SKILL.md playbooks](https://github.com/Bibarud/rudderwp-skills))
   Self-hosted multi-agent and Remote MCP client running inside `wp-admin`. Read actions run automatically while every database mutation requires an explicit human approval click.
 - **CiteScope** ([Live 18-page demo](https://citescope-demo.pages.dev/) | [Codester source](https://www.codester.com/items/78322/citescope-laravel-ai-visibility-saas-platform))
@@ -16,6 +18,8 @@ Direct email: `uddipanbarman242@gmail.com`
 
 ## Technical writing
 
+- [How I built a 6-platform white-label IPTV and OTT player suite plus Go portal under $5,000](https://bibarud.medium.com/60389f58dda6)
+- [Shipping production AI agents with strict MCP tool boundaries](https://bibarud.medium.com/c99a9db42471)
 - [Why I built a Remote MCP client inside wp-admin with human write approvals](https://bibarud.medium.com/why-i-built-a-remote-mcp-client-inside-wp-admin-with-human-write-approvals-8a37a15833e4)
 - [Why I built a self-hosted AI search visibility tracker instead of paying per-seat GEO SaaS fees](https://bibarud.medium.com/a5a33ae6eba0)
 
