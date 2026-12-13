@@ -7,6 +7,8 @@ Direct email: `uddipanbarman242@gmail.com`
 
 ## Shipped systems (live sandboxes, no login required)
 
+- **PitchSeal** ([GitHub repo v1.1.0](https://github.com/Bibarud/pitchseal) | [1080p showcase video](https://github.com/Bibarud/pitchseal/releases/download/v1.0.0/pitchseal-demo.mp4))
+  Open-source, self-hosted alternative to PandaDoc, Qwilr, and BetterProposals in a single Rust binary (`Axum 0.8` + `SQLite WAL`, MIT license). Ships interactive web proposals with live pricing toggles and quantity steppers, server-verified SHA-256 e-signatures, 3-step post-sign client onboarding, drag-and-drop Kanban pipeline and chapter builder, SQL-level pagination/sorting, bulk actions, CSV export, WCAG 2.2 accessibility (`CLS = 0.000`), and a native `/mcp` server.
 - **UddiCode OTT** ([Live showcase & package configurator](https://uddicode-ott.pages.dev/) | [6-platform architecture docs](https://github.com/Bibarud/uddicode-ott-architecture))
   Empty white-label IPTV/OTT media player software (zero streams or channels included) across Android/Android TV (`.apk`, 400K SQLite catalog on 1 GB RAM TVs), Samsung Tizen 4.0-7.0 (`.wgt`), LG webOS 3.x+ (`.ipk`), native Roku BrightScript (`.zip`), Windows 10/11 Store (`.msix`, LibVLC), and Media Station X, paired with a self-hosted Go + HTMX + PostgreSQL Admin, Reseller, and Device Activation Portal ($3,900 full suite / $1,490 starter / $490 48h kickoff vs $25k-$50k agency builds).
 - **RudderWP** ([Live sandbox](https://rudderwp.com/demo/index.html) | [AppSumo $49 deal](https://appsumo.com/products/rudderwp/) | [SKILL.md playbooks](https://github.com/Bibarud/rudderwp-skills))
